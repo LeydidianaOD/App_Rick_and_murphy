@@ -1,0 +1,621 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		7479C0F32FA27455001AEC10 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7479C0802F9FF60B001AEC10 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7479C0872F9FF60B001AEC10;
+			remoteInfo = ExamenTecnico_GCarso;
+		};
+		7479C1022FA27475001AEC10 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7479C0802F9FF60B001AEC10 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7479C0872F9FF60B001AEC10;
+			remoteInfo = ExamenTecnico_GCarso;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		7479C0882F9FF60B001AEC10 /* ExamenTecnico_GCarso.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExamenTecnico_GCarso.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7479C0EF2FA27455001AEC10 /* ExamenTecnico_GCarsoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ExamenTecnico_GCarsoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7479C0FC2FA27474001AEC10 /* GCarsoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GCarsoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7479C09A2F9FF60C001AEC10 /* Exceptions for "ExamenTecnico_GCarso" folder in "ExamenTecnico_GCarso" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+				Tests/UI/AppFlowUITests.swift,
+				Tests/ViewModels/CharacterListViewModelTests.swift,
+			);
+			target = 7479C0872F9FF60B001AEC10 /* ExamenTecnico_GCarso */;
+		};
+		7479C1082FA274A9001AEC10 /* Exceptions for "ExamenTecnico_GCarso" folder in "GCarsoTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Tests/UI/AppFlowUITests.swift,
+				Tests/ViewModels/CharacterListViewModelTests.swift,
+			);
+			target = 7479C0FB2FA27474001AEC10 /* GCarsoTests */;
+		};
+		7479C16E2FA2BCB3001AEC10 /* Exceptions for "ExamenTecnico_GCarso" folder in "ExamenTecnico_GCarsoTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Source/Data/Repositories/CharacterRepository.swift,
+				Source/Domain/Entities/Character.swift,
+				Source/Domain/Entities/Location.swift,
+				Source/Domain/UseCases/GetCharactersUseCase.swift,
+				Source/Presentation/CharactersList/CharacterListViewModel.swift,
+			);
+			target = 7479C0EE2FA27455001AEC10 /* ExamenTecnico_GCarsoTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		7479C08A2F9FF60B001AEC10 /* ExamenTecnico_GCarso */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7479C09A2F9FF60C001AEC10 /* Exceptions for "ExamenTecnico_GCarso" folder in "ExamenTecnico_GCarso" target */,
+				7479C16E2FA2BCB3001AEC10 /* Exceptions for "ExamenTecnico_GCarso" folder in "ExamenTecnico_GCarsoTests" target */,
+				7479C1082FA274A9001AEC10 /* Exceptions for "ExamenTecnico_GCarso" folder in "GCarsoTests" target */,
+			);
+			path = ExamenTecnico_GCarso;
+			sourceTree = "<group>";
+		};
+		7479C0F02FA27455001AEC10 /* ExamenTecnico_GCarsoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ExamenTecnico_GCarsoTests;
+			sourceTree = "<group>";
+		};
+		7479C0FD2FA27475001AEC10 /* GCarsoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GCarsoTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7479C0852F9FF60B001AEC10 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7479C0EC2FA27455001AEC10 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7479C0F92FA27474001AEC10 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7479C07F2F9FF60B001AEC10 = {
+			isa = PBXGroup;
+			children = (
+				7479C08A2F9FF60B001AEC10 /* ExamenTecnico_GCarso */,
+				7479C0F02FA27455001AEC10 /* ExamenTecnico_GCarsoTests */,
+				7479C0FD2FA27475001AEC10 /* GCarsoTests */,
+				7479C0892F9FF60B001AEC10 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7479C0892F9FF60B001AEC10 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7479C0882F9FF60B001AEC10 /* ExamenTecnico_GCarso.app */,
+				7479C0EF2FA27455001AEC10 /* ExamenTecnico_GCarsoTests.xctest */,
+				7479C0FC2FA27474001AEC10 /* GCarsoTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7479C0872F9FF60B001AEC10 /* ExamenTecnico_GCarso */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7479C09B2F9FF60C001AEC10 /* Build configuration list for PBXNativeTarget "ExamenTecnico_GCarso" */;
+			buildPhases = (
+				7479C0842F9FF60B001AEC10 /* Sources */,
+				7479C0852F9FF60B001AEC10 /* Frameworks */,
+				7479C0862F9FF60B001AEC10 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7479C08A2F9FF60B001AEC10 /* ExamenTecnico_GCarso */,
+			);
+			name = ExamenTecnico_GCarso;
+			packageProductDependencies = (
+			);
+			productName = ExamenTecnico_GCarso;
+			productReference = 7479C0882F9FF60B001AEC10 /* ExamenTecnico_GCarso.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7479C0EE2FA27455001AEC10 /* ExamenTecnico_GCarsoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7479C0F52FA27455001AEC10 /* Build configuration list for PBXNativeTarget "ExamenTecnico_GCarsoTests" */;
+			buildPhases = (
+				7479C0EB2FA27455001AEC10 /* Sources */,
+				7479C0EC2FA27455001AEC10 /* Frameworks */,
+				7479C0ED2FA27455001AEC10 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7479C0F42FA27455001AEC10 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7479C0F02FA27455001AEC10 /* ExamenTecnico_GCarsoTests */,
+			);
+			name = ExamenTecnico_GCarsoTests;
+			packageProductDependencies = (
+			);
+			productName = ExamenTecnico_GCarsoTests;
+			productReference = 7479C0EF2FA27455001AEC10 /* ExamenTecnico_GCarsoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7479C0FB2FA27474001AEC10 /* GCarsoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7479C1042FA27475001AEC10 /* Build configuration list for PBXNativeTarget "GCarsoTests" */;
+			buildPhases = (
+				7479C0F82FA27474001AEC10 /* Sources */,
+				7479C0F92FA27474001AEC10 /* Frameworks */,
+				7479C0FA2FA27474001AEC10 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7479C1032FA27475001AEC10 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7479C0FD2FA27475001AEC10 /* GCarsoTests */,
+			);
+			name = GCarsoTests;
+			packageProductDependencies = (
+			);
+			productName = GCarsoTests;
+			productReference = 7479C0FC2FA27474001AEC10 /* GCarsoTests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7479C0802F9FF60B001AEC10 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					7479C0872F9FF60B001AEC10 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					7479C0EE2FA27455001AEC10 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 7479C0872F9FF60B001AEC10;
+					};
+					7479C0FB2FA27474001AEC10 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 7479C0872F9FF60B001AEC10;
+					};
+				};
+			};
+			buildConfigurationList = 7479C0832F9FF60B001AEC10 /* Build configuration list for PBXProject "ExamenTecnico_GCarso" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7479C07F2F9FF60B001AEC10;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7479C0892F9FF60B001AEC10 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7479C0872F9FF60B001AEC10 /* ExamenTecnico_GCarso */,
+				7479C0EE2FA27455001AEC10 /* ExamenTecnico_GCarsoTests */,
+				7479C0FB2FA27474001AEC10 /* GCarsoTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7479C0862F9FF60B001AEC10 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7479C0ED2FA27455001AEC10 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7479C0FA2FA27474001AEC10 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7479C0842F9FF60B001AEC10 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7479C0EB2FA27455001AEC10 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7479C0F82FA27474001AEC10 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7479C0F42FA27455001AEC10 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7479C0872F9FF60B001AEC10 /* ExamenTecnico_GCarso */;
+			targetProxy = 7479C0F32FA27455001AEC10 /* PBXContainerItemProxy */;
+		};
+		7479C1032FA27475001AEC10 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7479C0872F9FF60B001AEC10 /* ExamenTecnico_GCarso */;
+			targetProxy = 7479C1022FA27475001AEC10 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7479C09C2F9FF60C001AEC10 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BL9Y5WKN8X;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ExamenTecnico_GCarso/Info.plist;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "\"Necesitamos autenticación para proteger tu lista de favoritos.\"";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.NeuraSoft.ExamenTecnico-GCarso";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7479C09D2F9FF60C001AEC10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BL9Y5WKN8X;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ExamenTecnico_GCarso/Info.plist;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "\"Necesitamos autenticación para proteger tu lista de favoritos.\"";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.NeuraSoft.ExamenTecnico-GCarso";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7479C09E2F9FF60C001AEC10 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = BL9Y5WKN8X;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7479C09F2F9FF60C001AEC10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = BL9Y5WKN8X;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7479C0F62FA27455001AEC10 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BL9Y5WKN8X;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.NeuraSoft.ExamenTecnico-GCarsoTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ExamenTecnico_GCarso.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ExamenTecnico_GCarso";
+			};
+			name = Debug;
+		};
+		7479C0F72FA27455001AEC10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BL9Y5WKN8X;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.NeuraSoft.ExamenTecnico-GCarsoTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ExamenTecnico_GCarso.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ExamenTecnico_GCarso";
+			};
+			name = Release;
+		};
+		7479C1052FA27475001AEC10 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BL9Y5WKN8X;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.NeuraSoft.GCarsoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ExamenTecnico_GCarso;
+			};
+			name = Debug;
+		};
+		7479C1062FA27475001AEC10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BL9Y5WKN8X;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.NeuraSoft.GCarsoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ExamenTecnico_GCarso;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7479C0832F9FF60B001AEC10 /* Build configuration list for PBXProject "ExamenTecnico_GCarso" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7479C09E2F9FF60C001AEC10 /* Debug */,
+				7479C09F2F9FF60C001AEC10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7479C09B2F9FF60C001AEC10 /* Build configuration list for PBXNativeTarget "ExamenTecnico_GCarso" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7479C09C2F9FF60C001AEC10 /* Debug */,
+				7479C09D2F9FF60C001AEC10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7479C0F52FA27455001AEC10 /* Build configuration list for PBXNativeTarget "ExamenTecnico_GCarsoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7479C0F62FA27455001AEC10 /* Debug */,
+				7479C0F72FA27455001AEC10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7479C1042FA27475001AEC10 /* Build configuration list for PBXNativeTarget "GCarsoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7479C1052FA27475001AEC10 /* Debug */,
+				7479C1062FA27475001AEC10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7479C0802F9FF60B001AEC10 /* Project object */;
+}
