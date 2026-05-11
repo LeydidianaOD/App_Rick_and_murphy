@@ -108,6 +108,7 @@ final class CharacterListViewModel: ObservableObject {
     func refreshCharacters() {
         currentPage = 1
         characters = []
+        isLastPage = false
         Task {
             await fetchCharacters()
         }
